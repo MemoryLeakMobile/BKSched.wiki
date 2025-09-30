@@ -1,4 +1,4 @@
-![alt](url)Báo cáo so sánh các giải pháp hiện có
+# Báo cáo so sánh các giải pháp hiện có
 
 ### Giải pháp được phân tích
 - MyBK (Web / hệ chính thức của trường)  
@@ -32,6 +32,8 @@
 - Không đồng bộ với Google Calendar.  
 - Không có thông báo thay đổi.  
 - Server có thể bị nghẽn vào mùa cao điểm (ví dụ: mùa thi, đăng ký học phần).  
+![photo_3_2025-09-30_16-49-05](https://github.com/user-attachments/assets/1028efe9-50e2-4c56-be9e-1d240c19db65)
+![photo_2_2025-09-30_16-49-05](https://github.com/user-attachments/assets/9ef9a21b-1f42-44bc-a9b2-916589467a10)
 
 ---
 
@@ -45,6 +47,7 @@
 - Không tự động cập nhật khi lịch thay đổi.  
 - Không có thông báo.  
 - **Thao tác phức tạp**: phải nhấn giữ trên MyBK, chọn tất cả, sao chép → dán vào textfield trên BKalendar → chọn tài khoản Google → đợi vài phút đồng bộ → mới thoát được trang.  
+![photo_1_2025-09-30_16-49-05](https://github.com/user-attachments/assets/e9a922d0-836f-4ed2-87e3-ad315a48a2e8)
 
 ---
 
@@ -60,6 +63,7 @@
 - Không tự động đồng bộ với Google Calendar.  
 - Không có thông báo thay đổi.  
 - Giao diện hầu như không cải thiện trải nghiệm so với MyBK web.  
+![photo_1_2025-09-30_16-49-31](https://github.com/user-attachments/assets/6e533d2b-bee3-4493-8ae4-b37e53e18e16)
 
 ---
 
