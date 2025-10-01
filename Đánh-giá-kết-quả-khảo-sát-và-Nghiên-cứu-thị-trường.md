@@ -1,7 +1,7 @@
 # 1. Tổng hợp kết quả khảo sát
 
 ## 1.1. Xác định thời điểm kết thúc khảo sát
-- **Thời gian khảo sát:** 2 tuần  
+- **Thời gian khảo sát:** 1 tuần  
 - **Số lượng phản hồi hợp lệ:** 52 sinh viên HCMUT  
 
 Mục tiêu ban đầu là tối thiểu 50 phản hồi, do đó nhóm đã **đạt 104% kỳ vọng**.  
