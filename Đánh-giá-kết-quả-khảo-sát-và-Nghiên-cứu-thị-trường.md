@@ -78,9 +78,36 @@ Mục tiêu ban đầu là tối thiểu 50 phản hồi, do đó nhóm đã **�
 - Giả định: “Sinh viên cần một công cụ quản lý lịch học và thi hiệu quả hơn MyBK.”  
 - Kết quả: Hoàn toàn **được xác nhận**.  
 - Điều chỉnh: Giải pháp cần tập trung vào 3 điểm chính:  
-  1. **Tự động đồng bộ thời khóa biểu & lịch thi**  
-  2. **Thông báo thay đổi khi có cập nhật**  
-  3. **Trải nghiệm đơn giản, thân thiện mobile**  
+### a) Tự động đồng bộ thời khóa biểu & lịch thi
+- **Vấn đề hiện tại**:  
+  + MyBK không hỗ trợ đồng bộ.  
+  + BKalendar chỉ nhập thủ công và chỉ hỗ trợ thời khóa biểu, không có lịch thi.  
+  + Người dùng thao tác nhiều bước → mất thời gian, dễ sai sót.  
+- **Insight khảo sát**:  
+  + 57,7% sinh viên quan tâm hoặc rất quan tâm đến việc đồng bộ với Google Calendar.  
+  + Nhiều phản hồi nhấn mạnh nhu cầu đồng bộ **tự động** thay vì thủ công.  
+- **Ý nghĩa giải pháp**: Giúp sinh viên luôn có lịch học và lịch thi chính xác trong Google Calendar, giảm rủi ro nhầm lịch hoặc bỏ lỡ lịch thi.  
+
+---
+
+### b) Thông báo thay đổi khi có cập nhật
+- **Vấn đề hiện tại**:  
+  + Khi MyBK thay đổi lịch học/thi, sinh viên không được thông báo → dễ nhầm phòng, đi sai giờ.  
+- **Insight khảo sát**:  
+  + 78,8% sinh viên từng gặp khó khăn vì MyBK thay đổi lịch mà không biết.  
+  + Nhiều trường hợp thực tế: “đi nhầm phòng”, “không biết phòng thi vì MyBK sập”.  
+- **Ý nghĩa giải pháp**: Cảnh báo kịp thời khi có thay đổi, giúp sinh viên chủ động điều chỉnh kế hoạch, giảm rủi ro thi rớt hoặc mất buổi học.  
+
+---
+
+### c) Trải nghiệm đơn giản, thân thiện mobile
+- **Vấn đề hiện tại**:  
+  + Giao diện MyBK dạng bảng, tràn màn hình trên điện thoại → khó nhìn, chữ nhỏ, thao tác bất tiện.  
+  + BKalendar thao tác phức tạp: phải copy–paste từ MyBK, nhiều bước, chờ lâu.  
+- **Insight khảo sát**:  
+  + Đa số sinh viên đánh giá TKB MyBK “khó nhìn trên điện thoại”.  
+  + Nhiều phản hồi cho rằng BKalendar “quá nhiều thao tác”, “phiền phức trên điện thoại”.  
+- **Ý nghĩa giải pháp**: App nhẹ, tối ưu mobile, thao tác chỉ cần đăng nhập → tự đồng bộ. Giảm rào cản sử dụng, tăng khả năng được chấp nhận.   
 
 ---
 
