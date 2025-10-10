@@ -41,3 +41,35 @@
 
 
 <img width="1144" height="3305" alt="Auto Sync Flow with Manual Sync Option (1)" src="https://github.com/user-attachments/assets/b08459bd-72d7-439a-82bc-06fed9cf06a4" />
+
+### Description  
+| Mục | Nội dung |  
+|------|-----------|  
+| **Tên chức năng** | Đồng bộ dữ liệu MyBK |  
+| **Mô tả (Description)** | Ứng dụng tự động hoặc theo yêu cầu người dùng đồng bộ dữ liệu từ MyBK, kiểm tra tính hợp lệ và thông báo nếu có thay đổi. |  
+| **Tác nhân (Actors)** | Hệ thống, Người dùng |  
+| **Tiền điều kiện (Preconditions)** | Người dùng đã đăng nhập MyBK và có kết nối Internet. |  
+| **Kích hoạt (Trigger)** | Người dùng nhấn nút “Đồng bộ ngay” hoặc đến thời điểm đồng bộ tự động. |  
+| **Hậu điều kiện (Postconditions)** | Dữ liệu được cập nhật mới nhất hoặc hiển thị thông báo lỗi nếu xảy ra sự cố. |  
+
+---
+
+### Luồng Chính (Main Flow)
+1. Bắt đầu tiến trình đồng bộ.  
+2. Kiểm tra người dùng có nhấn **Đồng bộ ngay** không.  
+3. Nếu không, kiểm tra đã đến thời điểm đồng bộ tự động chưa.  
+4. Nếu có, **lấy dữ liệu từ MyBK**.  
+5. Kiểm tra **kết nối MyBK**:  
+   - Nếu lỗi → hiển thị thông báo lỗi và gợi ý thử lại.  
+6. Nếu kết nối thành công → kiểm tra **tính hợp lệ của dữ liệu**.  
+7. Nếu dữ liệu hợp lệ → kiểm tra **có thay đổi so với trước đó không**.  
+8. Nếu có thay đổi → **thông báo cho người dùng**.  
+9. Kết thúc quá trình đồng bộ.  
+
+---
+
+### Luồng Ngoại Lệ / Lỗi (Alternate / Error Flow)
+- ⚠️ **Chưa đến thời điểm đồng bộ:** Hệ thống chờ đến lần kế tiếp.  
+- ❌ **Kết nối MyBK lỗi:** Hiển thị thông báo và cho phép thử lại.  
+- 🚫 **Dữ liệu không hợp lệ:** Hủy đồng bộ và gửi báo cáo lỗi.  
+- 🔄 **Không có thay đổi dữ liệu:** Hoàn tất mà không thông báo.  
