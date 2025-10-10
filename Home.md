@@ -24,6 +24,3 @@ Chào mừng bạn đến với **Wiki của dự án BKSched**! 🎓
 
 ---
 
-### 🧑‍💻 Clone Wiki Locally  
-```bash
-git clone https://github.com/NukitashiTeam/BKSched.wiki.git
