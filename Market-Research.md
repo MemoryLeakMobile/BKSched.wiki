@@ -199,6 +199,44 @@ Mục tiêu ban đầu là tối thiểu 50 phản hồi, do đó nhóm đã **�
 
 ---
 
+#### 4. BKNoti  
+**Thông tin:**  
+- Ứng dụng do sinh viên HCMUT phát triển năm 2013.  
+- Hỗ trợ xem điểm, lịch học, lịch thi và nhắc nhở.  
+
+**Ưu điểm:**  
+- Từng được cộng đồng sinh viên HCMUT sử dụng rộng rãi.  
+- Có khả năng lưu lịch thi vào Calendar.  
+
+**Hạn chế:**  
+- Đã ngừng duy trì, không còn tương thích với hệ thống MyBK hiện tại.  
+- Giao diện cũ, không thân thiện với thiết bị di động.  
+
+<div style="margin-top:12px;">
+  <img src="https://github.com/user-attachments/assets/1b770342-2fc3-4968-905a-00f5c25774e7" alt="BKNoti screenshot" width="250" style="vertical-align:top;">
+</div>  
+
+---
+
+#### 5. Google Calendar  
+**Thông tin:**  
+- Sản phẩm của Google dùng để quản lý lịch và công việc cá nhân.  
+- Hỗ trợ đồng bộ đa nền tảng (web, Android, iOS).  
+
+**Ưu điểm:**  
+- Giao diện hiện đại, thân thiện, dễ sử dụng.  
+- Ổn định và tích hợp sẵn trong hệ sinh thái Google.  
+
+**Hạn chế:**  
+- Không hỗ trợ đồng bộ trực tiếp với lịch học/lịch thi của HCMUT.  
+- Cần thao tác thủ công hoặc dùng app trung gian để nhập dữ liệu.  
+
+<div style="margin-top:12px;">
+  <img src="https://github.com/user-attachments/assets/8adb0d55-2109-4575-bb76-24e59b04a8be" alt="Google Calendar screenshot" width="250" style="vertical-align:top;">
+
+</div>  
+
+
 ### Bảng so sánh tổng hợp
 
 | Giải pháp | Tự động cập nhật | Hỗ trợ lịch thi | Thông báo thay đổi | Dễ sử dụng | Ưu điểm nổi bật | Hạn chế |
@@ -206,14 +244,18 @@ Mục tiêu ban đầu là tối thiểu 50 phản hồi, do đó nhóm đã **�
 | MyBK (web) | ✅ (dữ liệu gốc) | ✅ | ❌ | Thấp (chỉ tốt trên PC) | Chính thức, dữ liệu chuẩn | Tràn màn hình trên mobile, khó đọc, dạng bảng, không đồng bộ |
 | BKalendar | ❌ | ❌ | ❌ | Thấp (thao tác phức tạp) | Đồng bộ được vào Google Calendar | Không lịch thi, không cập nhật, thao tác nhiều bước |
 | MyBK Mobile | ❌ | ✅ | ❌ | TB | Có lịch học & thi trong app | Không đồng bộ, UI không cải thiện, ngừng maintain |
+| BKNoti | ❌ | ✅ | ✅ (nhắc nhở cơ bản) | TB | Từng phổ biến, có lưu lịch thi | Đã ngừng duy trì, không còn tương thích với MyBK |
+| Google Calendar | ❌ (không tích hợp HCMUT) | ❌ | ❌ | Cao | Giao diện hiện đại, ổn định, dễ dùng | Không đồng bộ với lịch học/lịch thi của HCMUT |
 
 ---
 
 ### Kết luận & khoảng trống
-- Không có ứng dụng nào hiện tại giải quyết đồng thời: **đồng bộ tự động** + **lịch thi** + **cảnh báo thay đổi** + **giao diện mobile tối ưu**.  
+Không có ứng dụng nào hiện tại giải quyết đồng thời: **đồng bộ tự động** + **lịch thi** + **cảnh báo thay đổi** + **giao diện mobile tối ưu**.  
 - MyBK chính thức đáng tin cậy nhưng bất tiện trên mobile, thiếu đồng bộ & thông báo.  
 - BKalendar hỗ trợ nhập vào Google Calendar nhưng thao tác phức tạp, không lịch thi, không cập nhật tự động.  
 - MyBK Mobile không còn maintain, giao diện gần giống web, thiếu tính năng hiện đại.  
+- BKNoti đã ngừng phát triển, không còn tương thích với MyBK hiện tại.  
+- Google Calendar giao diện đẹp, dễ dùng, nhưng không thể tự đồng bộ với MyBK.  
 
 **Khoảng trống:**  
 Cần một ứng dụng mới có:  
@@ -221,3 +263,4 @@ Cần một ứng dụng mới có:
 - Hỗ trợ cả thời khóa biểu và lịch thi.  
 - Cảnh báo thay đổi (push notification).  
 - Giao diện tối ưu cho điện thoại, trực quan và dễ dùng.  
+
